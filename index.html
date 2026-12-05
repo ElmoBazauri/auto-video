@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutrición en Hemodiálisis · Cap. 01 · Lección interactiva</title>
+<meta name="description" content="Lección interactiva narrada: cómo aprender sobre tu enfermedad renal mejora tu vida en hemodiálisis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="viewport">
+<div id="stage">
+
+  <!-- Mundo: cámara (fondo + escenas) + muñequito + tarjeta de información -->
+  <div id="sway">
+    <div id="cam">
+      <div id="bg"></div>
+      <main id="scenes">
+
+        <!-- 1 · pág. 14 -->
+        <section class="scene" data-i="0">
+          <button class="tap ctx" data-clip="s1_ctx">💡 Más contexto</button>
+          <p class="eyebrow">CAPÍTULO 01 · FUNDAMENTOS</p>
+          <h1 class="big" data-nopoint>¿Por qué aprender<br>sobre tu enfermedad<br>puede mejorar tu vida?</h1>
+          <div class="divider"><i></i></div>
+          <p class="lead">Una lección interactiva y narrada.</p>
+          <button class="cta" data-go="1">Comenzar la lección
+            <svg viewBox="0 0 24 24"><path d="M12 4l-1.4 1.4L16.2 11H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>
+          </button>
+        </section>
+
+        <!-- 2 · pág. 15 -->
+        <section class="scene" data-i="1">
+          <button class="tap ctx" data-clip="s2_ctx">💡 Más contexto</button>
+          <h2 class="title">La ciencia lo dice claro</h2>
+          <div class="divider"><i></i></div>
+          <div class="stack">
+            <button class="rowbox tap" data-clip="s2_a">
+              <i class="num">1</i><span class="txt">Las personas que entienden su enfermedad renal <b>van menos al hospital</b></span>
+              <span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span>
+            </button>
+            <button class="rowbox tap" data-clip="s2_b">
+              <i class="num">2</i><span class="txt">Sufren <b>menos infartos</b> y <b>viven más tiempo</b></span>
+              <span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span>
+            </button>
+            <button class="rowbox proof tap" data-clip="s2_c">
+              <i class="num">★</i><span class="txt">No es una frase de aliento. Son los resultados de estudios con más de <span class="mark">33,000 pacientes</span></span>
+              <span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span>
+            </button>
+          </div>
+          <p class="src">Fuentes: Chou C-L et al., Scientific Reports 2021 · Zimbudzi E et al., Nephrol Dial Transplant 2022 · Farris O et al., Health Psychology Review 2025</p>
+        </section>
+
+        <!-- 3 · pág. 16 (el usuario interviene) -->
+        <section class="scene" data-i="2">
+          <button class="tap ctx" data-clip="s3_ctx">💡 Más contexto</button>
+          <p class="eyebrow">LA PREGUNTA QUE TODOS SE HACEN ALGUNA VEZ</p>
+          <div class="qcard" id="qcard">
+            <p class="q1">Seamos honestos: casi todos, en algún momento, hemos pensado lo mismo</p>
+            <p class="q2">¿De verdad cambia algo que yo entienda mi enfermedad, o basta con seguir lo que me dicen sin preguntar tanto el porqué?</p>
+          </div>
+          <p class="hint" id="hint2">🗳️ Cuéntame: ¿tú qué piensas?</p>
+          <div class="answers" id="answers">
+            <button class="ans" data-n="1"><b>A</b> Sí, cambia mucho</button>
+            <button class="ans" data-n="2"><b>B</b> Basta con seguir las indicaciones</button>
+            <button class="ans" data-n="3"><b>C</b> No estoy seguro</button>
+          </div>
+          <div class="reply" id="reply" aria-live="polite">
+            <span class="wave"><b></b><b></b><b></b><b></b></span>
+            <p>Es una duda razonable y tiene una respuesta <strong>con respaldo sólido.</strong></p>
+          </div>
+        </section>
+
+        <!-- 4 · pág. 17 -->
+        <section class="scene" data-i="3">
+          <button class="tap ctx" data-clip="s4_ctx">💡 Un adelanto con números</button>
+          <h2 class="title two">Tres investigaciones publicadas en<br>revistas médicas de primer nivel</h2>
+          <div class="stack tight">
+            <button class="strip tap" id="strip" data-clip="s4_estudios">
+              <span class="s s0">
+                <svg class="ico" viewBox="0 0 64 40"><g fill="#5aa13a"><circle cx="12" cy="9" r="6"/><rect x="2" y="17" width="20" height="22" rx="8"/><circle cx="32" cy="9" r="6"/><rect x="22" y="17" width="20" height="22" rx="8"/><circle cx="52" cy="9" r="6"/><rect x="42" y="17" width="20" height="22" rx="8"/></g></svg>
+                <span><small>MÁS DE</small><big>33,000</big><em>personas con enfermedad renal</em></span>
+              </span>
+              <span class="s s1">
+                <svg class="ico" viewBox="0 0 48 48"><rect x="4" y="9" width="40" height="35" rx="6" fill="#3f7fd6"/><rect x="9" y="19" width="30" height="20" rx="3" fill="#e8f0fd"/><rect x="12" y="3" width="5" height="10" rx="2" fill="#3f7fd6"/><rect x="31" y="3" width="5" height="10" rx="2" fill="#3f7fd6"/><g fill="#6aa0e6"><rect x="12" y="22" width="5" height="5"/><rect x="21" y="22" width="5" height="5"/><rect x="30" y="22" width="5" height="5"/><rect x="12" y="31" width="5" height="5"/><rect x="21" y="31" width="5" height="5"/></g></svg>
+                <span><em>Les hicieron seguimiento por</em><big>DIEZ AÑOS</big></span>
+              </span>
+              <span class="s s2">
+                <svg class="ico" viewBox="0 0 64 48"><path d="M4 22l28-12 28 12-28 12z" fill="#5aa13a"/><path d="M16 29v9c0 4 7 7 16 7s16-3 16-7v-9l-16 7z" fill="#3f7fd6"/><path d="M58 24v12" stroke="#3f7fd6" stroke-width="3"/></svg>
+                <span><em>Quienes reciben <b>educación ordenada</b> sobre su enfermedad</em><big class="soft">obtienen resultados medibles</big></span>
+              </span>
+              <span class="wave"><b></b><b></b><b></b><b></b></span>
+            </button>
+            <button class="rowbox res tap" data-clip="s4_r1"><i class="num">1</i><span class="txt"><strong>VAN MENOS VECES AL HOSPITAL</strong></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox res tap" data-clip="s4_r2"><i class="num">2</i><span class="txt"><strong>RETRASAN EL INICIO DE LA DIÁLISIS</strong><small>Cuando todavía es posible</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox res tap" data-clip="s4_r3"><i class="num">3</i><span class="txt"><strong>VIVEN MÁS</strong></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+          </div>
+        </section>
+
+        <!-- 5 · pág. 26 · ¿Cuánto ayuda la educación? -->
+        <section class="scene" data-i="4">
+          <button class="tap ctx" data-clip="p26_info">💡 ¿Qué es la g de Hedges?</button>
+          <h2 class="title">¿Cuánto ayuda la educación?</h2>
+          <p class="eyebrow sub">TAMAÑO DEL EFECTO · g DE HEDGES</p>
+          <div class="bars" id="bars">
+            <button class="bar top tap" data-clip="p26_b1" style="--w:100%"><span class="lab">Calidad de vida</span><span class="track"><i class="fill"></i></span><b class="val">1.17</b><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="bar tap" data-clip="p26_b2" style="--w:55.6%"><span class="lab">Conocimiento de la enfermedad</span><span class="track"><i class="fill"></i></span><b class="val">0.65</b><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="bar tap" data-clip="p26_b3" style="--w:55.6%"><span class="lab">Tomar correctamente los medicamentos</span><span class="track"><i class="fill"></i></span><b class="val">0.65</b><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="bar tap" data-clip="p26_b4" style="--w:42.7%"><span class="lab">Seguir la dieta</span><span class="track"><i class="fill"></i></span><b class="val">0.50</b><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="bar tap" data-clip="p26_b5" style="--w:48.7%"><span class="lab">Menor aumento de peso entre sesiones</span><span class="track"><i class="fill"></i></span><b class="val">0.57</b><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="bar tap" data-clip="p26_b6" style="--w:27.4%"><span class="lab">Disminución del fósforo en sangre</span><span class="track"><i class="fill"></i></span><b class="val">0.32</b><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+          </div>
+        </section>
+
+        <!-- 6 · pág. 27 · La cadena de mejoras -->
+        <section class="scene" data-i="5">
+          <h2 class="title">La cadena de mejoras</h2>
+          <div class="divider"><i></i></div>
+          <div class="stack chain">
+            <button class="rowbox tap" data-clip="p27_s1"><i class="num">1</i><span class="txt">Los pacientes que aprenden más</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <div class="link">▼</div>
+            <button class="rowbox tap" data-clip="p27_s2"><i class="num">2</i><span class="txt">Toman mejor sus medicamentos</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <div class="link">▼</div>
+            <button class="rowbox tap" data-clip="p27_s3"><i class="num">3</i><span class="txt">Ganan menos peso entre sesiones</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <div class="link">▼</div>
+            <button class="rowbox tap" data-clip="p27_s4" data-info="p27_info"><i class="num">4</i><span class="txt">Disminuye el riesgo de problemas del corazón</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox final tap" data-clip="p27_outro"><span class="txt">APRENDER ENCIENDE UNA CADENA REAL DE MEJORAS; NO ES UN BENEFICIO AISLADO.</span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+          </div>
+        </section>
+
+        <!-- 7 · pág. 28 · ¿Por qué funciona? -->
+        <section class="scene" data-i="6">
+          <h2 class="title">¿Por qué funciona?</h2>
+          <p class="eyebrow sub">EL CAMINO DEL CONOCIMIENTO A LA SALUD</p>
+          <div class="ribbon">No es magia ni casualidad. Todo está en aprender sobre tu enfermedad y vivir más y mejor.</div>
+          <div class="stack">
+            <button class="rowbox big-row tap" data-clip="p28_s1" data-info="p28_info"><i class="num">1</i><span class="txt"><strong>Entiendes qué comer y qué evitar.</strong><small>No se trata de memorizar una lista aburrida. Entender por qué importan el potasio, el fósforo y el sodio cambia de verdad lo que decides poner en tu plato en casa.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox big-row tap" data-clip="p28_s2"><i class="num">2</i><span class="txt"><strong>Tomas tus medicamentos como corresponde.</strong><small>Cuando sabes para qué sirve cada pastilla, es mucho más probable que la tomes bien. El saber empuja al hacer.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+          </div>
+        </section>
+
+        <!-- 8 · pág. 29 · La cadena sigue -->
+        <section class="scene" data-i="7">
+          <h2 class="title">Y la cadena sigue</h2>
+          <p class="eyebrow sub">EL CAMINO DEL CONOCIMIENTO A LA SALUD · PASOS 3 A 5</p>
+          <div class="stack">
+            <button class="rowbox big-row tap" data-clip="p29_s3" data-info="p29_info3"><i class="num">3</i><span class="txt"><strong>Controlas mejor el líquido.</strong><small>Mejor manejo de tus pastillas y más conocimiento sobre nutrición se asocian con ganar menos peso entre una sesión y otra.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox big-row tap" data-clip="p29_s4"><i class="num">4</i><span class="txt"><strong>Tienes menos complicaciones.</strong><small>Fósforo, peso y presión controlada se asocian con hasta 50 % menos infartos y hospitalizaciones del corazón.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox big-row tap" data-clip="p29_s5" data-info="p29_info5"><i class="num">5</i><span class="txt"><strong>Vives más y mejor.</strong><small>El resultado final, según los tres estudios: tienes menos probabilidad de morir. Mejor calidad de vida.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+          </div>
+        </section>
+
+        <!-- 9 · pág. 30 · Lo que necesitas recordar -->
+        <section class="scene" data-i="8">
+          <h2 class="title">Lo que necesitas recordar</h2>
+          <div class="divider"><i></i></div>
+          <div class="stack tight">
+            <button class="rowbox compact tap" data-clip="p30_p1"><i class="num">1</i><span class="txt"><b>No es opinión, es evidencia.</b> Más de 33,000 pacientes seguidos hasta 10 años muestran que educarse baja la mortalidad entre 22 % y 60 %.</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox compact tap" data-clip="p30_p2"><i class="num">2</i><span class="txt">El <b>fósforo alto</b>, el <b>control de líquidos</b> y las <b>pastillas para el fósforo</b> son las áreas donde aprender rinde el mayor beneficio medido.</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox compact tap" data-clip="p30_p3" data-info="p30_info3"><i class="num">3</i><span class="txt">Los pacientes educados también se hospitalizan, pero con <b>mejor pronóstico</b>: internamientos más cortos, menos eventos graves y mucha menos mortalidad.</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox compact tap" data-clip="p30_p4"><i class="num">4</i><span class="txt"><b>Aprender no reemplaza tu diálisis ni tus pastillas, las acompaña</b>, y la diferencia es real y medible.</span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+          </div>
+        </section>
+
+        <!-- 10 · pág. 31 · Cierre -->
+        <section class="scene" data-i="9">
+          <h2 class="title">Tres ideas para llevarte</h2>
+          <div class="divider"><i></i></div>
+          <div class="stack">
+            <button class="rowbox big-row imp tap" data-clip="p31_m1"><i class="num">!</i><span class="txt"><strong>MUY IMPORTANTE</strong><small>El conocimiento no es un lujo opcional en tu tratamiento: la evidencia muestra que reduce tu mortalidad entre 22 % y 60 %.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox big-row avoid tap" data-clip="p31_m2" data-info="p31_info"><i class="num">✕</i><span class="txt"><strong>EVITA</strong><small>Evita tomar decisiones sobre tu dieta o tu tratamiento sin consultarlas antes con tu equipo de nefrología.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+            <button class="rowbox big-row can tap" data-clip="p31_m3"><i class="num">✓</i><span class="txt"><strong>TÚ PUEDES</strong><small>Puedes preguntar todo lo que necesites en tus consultas. Cada pregunta que haces mejora tu propio pronóstico; no hay preguntas «tontas» aquí.</small></span><span class="tick"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span class="wave"><b></b><b></b><b></b><b></b></span></button>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- Muñequito guía (comparte el vaivén de la cámara, pero no su zoom) -->
+    <div id="mascot" aria-hidden="true">
+      <svg viewBox="0 0 200 330">
+        <ellipse class="m-shadow" cx="100" cy="318" rx="54" ry="8" fill="rgba(31,53,96,.2)"/>
+        <g class="m-all">
+          <g class="leg legL"><rect x="76" y="226" width="22" height="72" rx="10" fill="#2f4f86"/><ellipse cx="84" cy="304" rx="18" ry="9" fill="#1c2740"/></g>
+          <g class="leg legR"><rect x="102" y="226" width="22" height="72" rx="10" fill="#2f4f86"/><ellipse cx="116" cy="304" rx="18" ry="9" fill="#1c2740"/></g>
+          <path d="M62 122 Q62 112 74 112 H126 Q138 112 138 122 V236 Q138 246 128 246 H72 Q62 246 62 236Z" fill="#fff" stroke="#c4d6f3" stroke-width="3"/>
+          <path d="M84 112 L100 142 L116 112Z" fill="#3f7fd6"/>
+          <line x1="100" y1="144" x2="100" y2="244" stroke="#d6e3f8" stroke-width="3"/>
+          <path d="M82 114 Q76 168 100 176 Q124 168 118 114" stroke="#44546e" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <circle cx="100" cy="178" r="7" fill="#44546e"/>
+          <path d="M112 196c0-6 5-9 9-7 4-3 10 0 9 6-1 7-7 9-11 8-4 1-8-2-7-7z" fill="#e76f51"/>
+          <g class="arm armL"><rect x="46" y="122" width="22" height="76" rx="11" fill="#fff" stroke="#c4d6f3" stroke-width="3"/><circle cx="57" cy="206" r="12" fill="#f4c7a1"/></g>
+          <g class="arm armR"><rect x="132" y="122" width="22" height="76" rx="11" fill="#fff" stroke="#c4d6f3" stroke-width="3"/><circle cx="143" cy="206" r="12" fill="#f4c7a1"/></g>
+          <g class="head">
+            <rect x="92" y="96" width="16" height="22" rx="6" fill="#eab98f"/>
+            <circle cx="54" cy="76" r="9" fill="#f0bd95"/><circle cx="146" cy="76" r="9" fill="#f0bd95"/>
+            <circle cx="100" cy="68" r="48" fill="#f7cfab"/>
+            <path d="M52 66 Q54 20 100 20 Q148 20 148 66 Q134 44 100 46 Q68 44 52 66Z" fill="#3a2a20"/>
+            <circle cx="76" cy="86" r="8" fill="#f6a99a" opacity=".55"/><circle cx="124" cy="86" r="8" fill="#f6a99a" opacity=".55"/>
+            <g class="eyes"><ellipse cx="82" cy="72" rx="9" ry="10.5" fill="#fff"/><ellipse cx="118" cy="72" rx="9" ry="10.5" fill="#fff"/>
+              <circle cx="84" cy="74" r="5.5" fill="#2a3550"/><circle cx="116" cy="74" r="5.5" fill="#2a3550"/>
+              <circle cx="86" cy="71.5" r="2" fill="#fff"/><circle cx="118" cy="71.5" r="2" fill="#fff"/></g>
+            <path class="brow" d="M72 56 Q82 50 92 56 M108 56 Q118 50 128 56" stroke="#3a2a20" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <path class="smile" d="M86 96 Q100 109 114 96" stroke="#8b3a3a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <g class="mouth-open"><ellipse cx="100" cy="100" rx="10" ry="8" fill="#7a2a2a"/><ellipse cx="100" cy="105" rx="6" ry="3.2" fill="#e57d7d"/></g>
+          </g>
+          <g class="thinkq"><circle cx="160" cy="26" r="20" fill="#fff" stroke="#3f7fd6" stroke-width="3"/><text x="160" y="35" font-size="26" font-weight="700" text-anchor="middle" fill="#3f7fd6" font-family="Quicksand,sans-serif">?</text></g>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Tarjeta de «Más información» -->
+    <div id="infoDim"></div>
+    <aside id="infoCard" aria-live="polite">
+      <span class="tag">💡 MÁS INFORMACIÓN</span>
+      <p id="infoTxt"></p>
+    </aside>
+  </div>
+
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="brand"><span class="badge">DEMO</span> Nutrición en Hemodiálisis · Capítulo 01</div>
+    <nav class="dots" id="dots" aria-label="Progreso"></nav>
+    <div class="tools">
+      <button id="btnAuto" class="pill" title="Modo automático: se narra solo, como un video">▶ AUTO</button>
+      <button id="btnPause" class="tool" title="Pausar" aria-label="Pausar"><svg id="icoPause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg></button>
+      <button id="btnReplay" class="tool" title="Repetir narración" aria-label="Repetir narración"><svg viewBox="0 0 24 24"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg></button>
+      <button id="btnMute" class="tool" title="Silenciar" aria-label="Silenciar"><svg viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+    </div>
+  </header>
+
+  <!-- Subtítulos tipo Reels + navegación -->
+  <footer class="bottom">
+    <button id="btnPrev" class="nav" aria-label="Anterior">← Anterior</button>
+    <div class="captions" id="captions" aria-live="polite"><span id="capText">Elige cómo quieres ver la lección para comenzar.</span></div>
+    <button id="btnNext" class="nav primary" aria-label="Siguiente">Siguiente →</button>
+  </footer>
+
+  <!-- Aviso al tocar durante el modo automático -->
+  <div class="overlay hidden" id="askMode" role="alertdialog" aria-labelledby="askTitle">
+    <div class="panel warn">
+      <div class="warn-ico" aria-hidden="true">
+        <svg viewBox="0 0 64 56"><path d="M32 4L2 54h60z" fill="#ffd60a" stroke="#1c2740" stroke-width="4" stroke-linejoin="round"/><rect x="29" y="20" width="6" height="18" rx="3" fill="#1c2740"/><circle cx="32" cy="45" r="3.6" fill="#1c2740"/></svg>
+      </div>
+      <h2 id="askTitle">¿Cómo quieres continuar?</h2>
+      <p>Estás viendo la lección en <b>modo automático</b>. Puedes seguir tú mismo tocando cada recuadro, o dejar que continúe sola justo donde se quedó.</p>
+      <div class="btns">
+        <button class="cta" id="btnKeepAuto">▶ Seguir en automático</button>
+        <button class="cta alt" id="btnGoManual">👆 Pasar a manual</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pantalla de inicio -->
+  <div class="overlay" id="start">
+    <div class="panel">
+      <span class="badge big">DEMO PARA CLIENTE · VERSIÓN B</span>
+      <h1>Nutrición práctica para tu vida en hemodiálisis</h1>
+      <p>Capítulo 01 · Fundamentos<br>Páginas 14 a 17 y 26 a 31 convertidas en lección interactiva narrada.</p>
+      <div class="btns">
+        <button class="cta" id="btnStartAuto">▶ Ver en modo automático</button>
+        <button class="cta alt" id="btnStartManual">👆 Explorar yo mismo</button>
+      </div>
+      <small>Activa el volumen · Narración con voz de ElevenLabs</small>
+    </div>
+  </div>
+
+  <!-- Pantalla final -->
+  <div class="overlay hidden" id="end">
+    <div class="panel">
+      <div id="endMascot" class="cheer talk" aria-hidden="true"></div>
+      <h1>¡Lo lograste!</h1>
+      <p>Así se vería un capítulo: el paciente escucha, toca, responde y avanza a su ritmo, o lo ve como un video.</p>
+      <p class="disc">Material educativo. No reemplaza la evaluación de tu nefrólogo, tu nutricionista ni tu equipo de salud.</p>
+      <div class="btns">
+        <button class="nav" id="btnBack">← Volver a la última escena</button>
+        <button class="cta" id="btnRestart">↺ Reiniciar demo</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+<audio id="player" preload="auto"></audio>
+<script src="app.js"></script>
+</body>
+</html>
